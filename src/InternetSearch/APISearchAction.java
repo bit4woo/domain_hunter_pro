@@ -197,8 +197,8 @@ public class APISearchAction extends AbstractAction {
 					
 					DoSearchOneWithXEngines(searchType, content, engineList, sourceTabName, true, false);
 					try {
-						//避免 "errmsg":"[45012] 请求速度过快"				
-						Thread.sleep(500);
+						//避免 "errmsg":"[45012] 请求速度过快"
+						Thread.sleep(1000);
 					} catch (InterruptedException e) {
 						e.printStackTrace();
 					}
